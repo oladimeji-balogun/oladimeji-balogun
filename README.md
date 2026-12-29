@@ -1,6 +1,6 @@
 ### Hi, I'm Oladimeji
 
-ML engineer and researcher in Nigeria. I build LLM agents and backend systems that run in production, and I research how to make AI reliable where it's actually used: medical imaging, low-resource languages, cheap hardware.
+ML researcher and engineer from Nigeria. I build and study AI systems that stay reliable where they're actually used, across healthcare, agriculture, African languages and autonomous systems, and I build production AI software alongside my research.
 
 **Now**
 - AI Engineer at Evyanna: production LLM agents, plus a Go backend for logistics
